@@ -1,0 +1,41 @@
+[
+    {
+        "student_id": "101",
+        "name": "sai",
+        "subjects": {
+            "maths": 12.0,
+            "science": 11.0,
+            "physics": 9.0,
+            "art": 1.0
+        },
+        "study_date": "22-12-2009",
+        "total_hours": 33.0,
+        "average_hours": 8.25,
+        "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "102",
+        "name": "shruti",
+        "subjects": {
+            "phy": 4.0,
+            "chem": 5.0,
+            "math": null,
+            "art": 2.0
+        },
+        "study_date": "22-12-2009",
+        "total_hours": null,
+        "average_hours": null,
+        "status": null
+    },
+    {
+        "student_id": "111",
+        "name": "sai",
+        "subjects": {
+            "math": 12.0
+        },
+        "study_date": "12-12-2009",
+        "total_hours": 12.0,
+        "average_hours": 12.0,
+        "status": "Good Study Schedule"
+    }
+]
