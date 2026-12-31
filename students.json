@@ -37,5 +37,17 @@
         "total_hours": 12.0,
         "average_hours": 12.0,
         "status": "Good Study Schedule"
+    },
+    {
+        "student_id": "109",
+        "name": "Eekshitha",
+        "subjects": {
+            "python": 3.0,
+            "ds": 2.0
+        },
+        "study_date": "31-12-2026",
+        "total_hours": 5.0,
+        "average_hours": 2.5,
+        "status": "Moderate Study Schedule"
     }
 ]
